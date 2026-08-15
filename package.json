@@ -5,13 +5,16 @@
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "format": "oxfmt .",
+    "format:check": "oxfmt --check ."
   },
   "dependencies": {
     "remix": "^3.0.0-beta.6"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20260813.1",
+    "oxfmt": "^0.63.0",
     "typescript": "^7.0.2",
     "wrangler": "^4.122.0"
   }
