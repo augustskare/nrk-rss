@@ -11,24 +11,12 @@ Take the slug from an NRK Radio podcast URL — for `https://radio.nrk.no/podkas
 that is `berrfoss` — and subscribe to:
 
 ```
-https://<host>/berrfoss
+https://nrk-rss.no/berrfoss
 ```
 
 Each feed item also advertises a [chapters](https://podcastindex.org/namespace/1.0#chapters)
 document, built from NRK's index points:
 
 ```
-https://<host>/berrfoss/<episodeId>/chapters
-```
-
-## Development
-
-Runs on Cloudflare Workers.
-
-```sh
-npm install
-npm run dev        # local worker
-npm run typecheck
-npm run format     # oxfmt
-npm run deploy
+https://nrk-rss.no/berrfoss/<episodeId>/chapters
 ```
