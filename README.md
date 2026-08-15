@@ -2,8 +2,8 @@
 
 RSS feeds for NRK Radio podcasts, so they can be played in a normal podcast app.
 
-This is a simplified version of [NRSS](https://github.com/olaven/nrss) by
-Olav Sundfør ([@olaven](https://github.com/olaven)).
+Inspired by [NRSS](https://github.com/olaven/nrss) by Olav Sundfør
+([@olaven](https://github.com/olaven)) — this is a simplified version of it.
 
 ## Usage
 
